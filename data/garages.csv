@@ -1,0 +1,16 @@
+garage_id,garage_name,area,specialties,core_specialties,vehicle_types,latitude,longitude,estimated_price_qar,customer_rating,job_completion_rate,availability,avg_response_minutes,review_count
+G01,Pearl Coast Auto Care,The Pearl,engine;brakes;ac;electrical,engine;electrical,sedan;suv;pickup;luxury,25.3720,51.5480,950,4.8,0.96,available,20,340
+G02,Corniche Quick Fix,West Bay,brakes;tyres;ac;electrical,tyres,sedan;suv;pickup;luxury,25.3190,51.5250,380,2.9,0.78,available,15,85
+G03,Desert Falcon Motors,Al Wakrah,engine;transmission;brakes;suspension,engine;transmission,sedan;suv;pickup;luxury,25.1750,51.6000,1100,4.9,0.97,limited,35,12
+G04,Sadd Street Garage,Al Sadd,engine;brakes;ac;tyres;electrical;suspension,brakes;suspension,sedan;suv;pickup,25.2840,51.4960,520,4.1,0.90,available,25,260
+G05,Industrial Area Budget Motors,Industrial Area,engine;brakes;tyres;ac;suspension,engine;tyres,sedan;suv;pickup,25.1960,51.4180,290,3.8,0.85,available,110,140
+G06,Lusail Precision Euro Specialists,Lusail,engine;electrical;transmission;ac,engine;electrical;transmission,sedan;suv;luxury,25.4180,51.4920,1650,4.9,0.98,limited,30,5
+G07,Rayyan Cool Air Auto,Al Rayyan,ac;electrical,ac,sedan;suv;pickup;luxury,25.2920,51.4240,420,4.5,0.93,available,18,190
+G08,Al Hilal Tyre & Brake Centre,Al Hilal,tyres;brakes;suspension,tyres;brakes,sedan;suv;pickup;luxury,25.2580,51.5510,340,4.3,0.91,available,12,410
+G09,Msheireb Motor Works,Msheireb,engine;brakes;ac;electrical;transmission,engine,sedan;suv;pickup;luxury,25.2865,51.5270,780,3.4,0.82,unavailable,45,60
+G10,Gharrafa Family Garage,Al Gharrafa,brakes;ac;tyres;electrical;engine,brakes;ac,sedan;suv;pickup,25.3330,51.4700,450,4.0,0.88,limited,40,150
+G11,Salwa Road Auto Electric,Salwa Road,electrical;ac;engine,electrical,sedan;suv;pickup;luxury,25.2560,51.4720,500,4.6,0.94,available,22,220
+G12,Wakrah Harbour Service Centre,Al Wakrah,brakes;tyres;ac;engine;suspension,suspension,sedan;suv;pickup,25.1680,51.6070,410,3.6,0.80,available,60,70
+G13,Abu Hamour 4x4 Specialists,Abu Hamour,suspension;transmission;engine;tyres;brakes,suspension;transmission,suv;pickup,25.2400,51.4950,880,4.7,0.95,available,28,8
+G14,West Bay Express Lube & Brakes,West Bay,brakes;engine;tyres,brakes,sedan;suv;pickup;luxury,25.3250,51.5310,600,3.1,0.75,available,10,45
+G15,Old Airport Value Auto,Old Airport,engine;brakes;ac;tyres;electrical;suspension,ac,sedan;suv;pickup;luxury,25.2600,51.5670,330,3.9,0.87,limited,75,120
