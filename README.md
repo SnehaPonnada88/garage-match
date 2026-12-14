@@ -3,6 +3,8 @@
 A small portfolio prototype showing how a car-services marketplace could match a customer's
 repair request to the most suitable garages, rank them, and explain every ranking decision.
 
+**Live demo:** https://garage-match-sneha.streamlit.app/ (main ranking app, plus the Evaluation Lab in the sidebar)
+
 > **Synthetic data, heuristic scoring.** Every garage, price, rating and location in this project is
 > fictional and was invented for demonstration. It is **not** real Gartally data. The ranking uses
 > transparent, hand-designed scoring rules — **not** a trained machine-learning model.
